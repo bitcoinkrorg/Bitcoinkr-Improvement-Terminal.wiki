@@ -1,1 +1,8 @@
-Welcome to the bitcoin-korean-translation wiki!
+비트코인 개선 터미널에 오신걸 환영합니다.
+
+* 번역하는 방법
+* 칼럼 올리는 방법
+* 유용한 링크 올리는 방법
+
+위의 주제들을 살펴보실 수 있습니다.
+
