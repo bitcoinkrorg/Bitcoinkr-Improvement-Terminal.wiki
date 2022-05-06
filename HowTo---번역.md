@@ -3,9 +3,9 @@
 비트코인 커뮤니티에 기여하고 싶은 분이라면 누구나 번역에 동참하실 수 있습니다.
 
 ## 방법
-1. [번역 폴더](https://github.com/bitcoinkrorg/Bitcoinkr-Improvement-Terminal/tree/main/01.%20Translation%20-%20%E1%84%87%E1%85%A5%E1%86%AB%E1%84%8B%E1%85%A7%E1%86%A8)로 이동하여 글을 임의적으로 골라봅니다.
+1. [번역 폴더](https://github.com/bitcoinkrorg/Bitcoinkr-Improvement-Terminal/tree/main/01.%20Translation%20-%20%E1%84%87%E1%85%A5%E1%86%AB%E1%84%8B%E1%85%A7%E1%86%A8)로 이동하여 글 길이, 난이도 등을 고려하여 글을 마음속으로 골라봅니다.
 
-2. 글을 골랐다면 이제 커뮤니티에 알립니다.
+2. 번역할 글을 정했다면 이제 커뮤니티에 알립니다.
 
 [Issue 이슈]() 란으로 이동하여 번역할 글의 제목을 "번역:" 과 대략의 초벌 날짜와 함께 적습니다.<br>
 예) 번역: 비트코인은 미래다 - 3/12
